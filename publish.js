@@ -37,9 +37,9 @@ var emails = [
 ];
 
 var urls=[
+	'vuqdvhjhf.cc',
 	'nrmrpjvcz.cc',
 	'owzhdxman.cc',
-	'ksxqsjdww.cc',
 ];                                                                                                                  
 
 var JumpPage="https://aicrdj10.com";
