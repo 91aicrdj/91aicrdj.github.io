@@ -42,7 +42,7 @@ var urls=[
 	'owzhdxman.cc',
 ];                                                                                                                  
 
-var JumpPage="https://aicrdj10.com";
+var JumpPage="https://rabmgvnl.cc";
 
 var newestUrls = [];
 
